@@ -11,6 +11,8 @@
 [![Glama](https://glama.ai/mcp/servers/Bytestay/shipshape-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Bytestay/shipshape-mcp)
 [![Shipshape MCP server](https://mcprush.com/badge/bytestay-shipshape-mcp/card.svg)](https://mcprush.com/to/bytestay-shipshape-mcp?ref=badge)
 
+![Claude Code calls Shipshape on a Dockerfile and lists the grade, score and each finding with its line, severity and fix](https://raw.githubusercontent.com/Bytestay/shipshape-mcp/main/docs/demo.png)
+
 Let your coding agent lint a Dockerfile or Kubernetes manifest before handing it over: root in the final stage, unpinned base images, `curl | sh`, secrets in ENV/ARG, Pod Security Standards, resources and probes.
 
 The server is open source (MIT). It calls the [Shipshape API](https://shipshape.bytestay.pt), which is paid, with a free plan.
