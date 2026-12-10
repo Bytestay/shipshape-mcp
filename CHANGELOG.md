@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.11](https://github.com/Bytestay/shipshape-mcp/compare/bytestay-shipshape-mcp-v0.2.10...bytestay-shipshape-mcp-v0.2.11) (2026-12-10)
+
+
+### Documentation
+
+* add a demo screenshot under the README title ([#22](https://github.com/Bytestay/shipshape-mcp/issues/22)) ([f5ea004](https://github.com/Bytestay/shipshape-mcp/commit/f5ea004209f3e3df7d66f9315992c21fd808aa08))
+
 ## [0.2.10](https://github.com/Bytestay/shipshape-mcp/compare/bytestay-shipshape-mcp-v0.2.9...bytestay-shipshape-mcp-v0.2.10) (2026-11-23)
 
 
